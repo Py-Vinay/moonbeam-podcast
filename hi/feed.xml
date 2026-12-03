@@ -10,17 +10,9 @@
     <itunes:image href="https://Py-Vinay.github.io/moonbeam-podcast/hi/cover.jpg" />
     <itunes:owner>
       <itunes:name>Moonbeam Tales</itunes:name>
-      <itunes:email>hello@example.com</itunes:email>
+      <itunes:email>vinayverma6230@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:category text="Kids &amp; Family" />
-    <item>
-      <title>मीलो और चाँदी जैसा चाँद कंबल</title>
-      <description>3 से 6 साल के बच्चों के लिए मीलो खरगोश और उसके दोस्त जुगनू की एक प्यारी और शांत सोने की कहानी।</description>
-      <guid isPermaLink="false">hi-2026-12-99</guid>
-      <pubDate>Thu, 03 Dec 2026 10:21:10 +0000</pubDate>
-      <enclosure url="https://Py-Vinay.github.io/moonbeam-podcast/hi/episodes/2026-12-99.mp3" length="871653" type="audio/mpeg" />
-      <itunes:duration>36</itunes:duration>
-    </item>
     <item>
       <title>बादल का तकिया</title>
       <description>कीकी नन्हीं लाल पांडा के साथ इस प्यारी सोने की कहानी में शामिल हों, जहाँ वह एक बड़ा बादलों का तकिया पाती है और तारों के नीचे अपने दोस्तों के साथ साझा करती है।</description>

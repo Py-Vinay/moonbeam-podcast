@@ -10,17 +10,9 @@
     <itunes:image href="https://Py-Vinay.github.io/moonbeam-podcast/en/cover.jpg" />
     <itunes:owner>
       <itunes:name>Moonbeam Tales</itunes:name>
-      <itunes:email>hello@example.com</itunes:email>
+      <itunes:email>vinayverma6230@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:category text="Kids &amp; Family" />
-    <item>
-      <title>Milo and the Silver Moon Blanket</title>
-      <description>A gentle bedtime story for kids ages 3-6 about Milo the little rabbit and his firefly friend Jugnu discovering how the meadow goes to sleep.</description>
-      <guid isPermaLink="false">en-2026-12-99</guid>
-      <pubDate>Thu, 03 Dec 2026 10:21:10 +0000</pubDate>
-      <enclosure url="https://Py-Vinay.github.io/moonbeam-podcast/en/episodes/2026-12-99.mp3" length="699202" type="audio/mpeg" />
-      <itunes:duration>29</itunes:duration>
-    </item>
     <item>
       <title>The Cloud Pillow</title>
       <description>Join Kiki the little red panda in a soothing bedtime story as she finds a giant cloud-pillow and shares it with her friends under the stars. Perfect for helping kids aged 3-6 drift off to sleep.</description>

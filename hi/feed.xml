@@ -14,6 +14,14 @@
     </itunes:owner>
     <itunes:category text="Kids &amp; Family" />
     <item>
+      <title>छोटू का प्यारा घोंसला</title>
+      <description>आइए सुनें छोटू गिलहरी की एक प्यारी सी सोने की कहानी। छोटू अपने थके हुए माता-पिता के लिए सूखे पत्तों का एक गर्म घोंसला बनाता है। बच्चों के लिए बेहद शांत और आरामदायक कहानी।</description>
+      <guid isPermaLink="false">hi-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://Py-Vinay.github.io/moonbeam-podcast/hi/episodes/2026-12-04.mp3" length="3181696" type="audio/mpeg" />
+      <itunes:duration>199</itunes:duration>
+    </item>
+    <item>
       <title>बादल का तकिया</title>
       <description>कीकी नन्हीं लाल पांडा के साथ इस प्यारी सोने की कहानी में शामिल हों, जहाँ वह एक बड़ा बादलों का तकिया पाती है और तारों के नीचे अपने दोस्तों के साथ साझा करती है।</description>
       <guid isPermaLink="false">hi-2026-12-03</guid>

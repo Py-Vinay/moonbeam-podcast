@@ -14,6 +14,14 @@
     </itunes:owner>
     <itunes:category text="Kids &amp; Family" />
     <item>
+      <title>Chotu's Cozy Nest</title>
+      <description>Join Chotu the little squirrel in a cozy bedtime story as he gathers soft dry leaves to make a warm sleeping nest for his tired parents. Perfect for toddlers and children aged 3-6 to wind down and fall asleep.</description>
+      <guid isPermaLink="false">en-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://Py-Vinay.github.io/moonbeam-podcast/en/episodes/2026-12-04.mp3" length="2926283" type="audio/mpeg" />
+      <itunes:duration>183</itunes:duration>
+    </item>
+    <item>
       <title>The Cloud Pillow</title>
       <description>Join Kiki the little red panda in a soothing bedtime story as she finds a giant cloud-pillow and shares it with her friends under the stars. Perfect for helping kids aged 3-6 drift off to sleep.</description>
       <guid isPermaLink="false">en-2026-12-03</guid>

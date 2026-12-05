@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
-    <title>Moonbeam Tales - Bedtime Stories (Hindi)</title>
+    <title>Moonbeam Tales - Kids Adventure Stories (Hindi)</title>
     <link>https://Py-Vinay.github.io/moonbeam-podcast/hi/feed.xml</link>
     <language>hi-IN</language>
-    <description>Cozy daily Hindi bedtime stories for ages 3-6.</description>
+    <description>Fun daily Hindi adventure, mystery, and curiosity stories for ages 3-6.</description>
     <itunes:author>Moonbeam Tales</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://Py-Vinay.github.io/moonbeam-podcast/hi/cover.jpg" />

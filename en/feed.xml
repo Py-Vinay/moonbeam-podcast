@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
-    <title>Moonbeam Tales - Bedtime Stories (English)</title>
+    <title>Moonbeam Tales - Kids Adventure Stories (English)</title>
     <link>https://Py-Vinay.github.io/moonbeam-podcast/en/feed.xml</link>
     <language>en-US</language>
-    <description>Cozy daily English bedtime stories for ages 3-6.</description>
+    <description>Fun daily English adventure, mystery, and curiosity stories for ages 3-6.</description>
     <itunes:author>Moonbeam Tales</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://Py-Vinay.github.io/moonbeam-podcast/en/cover.jpg" />
@@ -13,6 +13,14 @@
       <itunes:email>vinayverma6230@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:category text="Kids &amp; Family" />
+    <item>
+      <title>Golu and the Magical Golden Footprints</title>
+      <description>Join Golu the baby elephant in an exciting jungle adventure as he follows a trail of magical glowing golden footprints! Perfect bedtime story for kids aged 3-6.</description>
+      <guid isPermaLink="false">en-2026-12-05-adventure</guid>
+      <pubDate>Sat, 05 Dec 2026 05:00:37 +0000</pubDate>
+      <enclosure url="https://Py-Vinay.github.io/moonbeam-podcast/en/episodes/2026-12-05-adventure.mp3" length="2512534" type="audio/mpeg" />
+      <itunes:duration>157</itunes:duration>
+    </item>
     <item>
       <title>Chotu's Cozy Nest</title>
       <description>Join Chotu the little squirrel in a cozy bedtime story as he gathers soft dry leaves to make a warm sleeping nest for his tired parents. Perfect for toddlers and children aged 3-6 to wind down and fall asleep.</description>

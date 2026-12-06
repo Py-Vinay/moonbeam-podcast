@@ -4,7 +4,7 @@
     <title>Moonbeam Tales - Kids Adventure Stories (Hindi)</title>
     <link>https://Py-Vinay.github.io/moonbeam-podcast/hi/feed.xml</link>
     <language>hi-IN</language>
-    <description>Fun daily Hindi adventure, mystery, and curiosity stories for ages 3-6.</description>
+    <description>Fun daily Hindi adventure, mystery, and curiosity stories for ages 5-10.</description>
     <itunes:author>Moonbeam Tales</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://Py-Vinay.github.io/moonbeam-podcast/hi/cover.jpg" />
@@ -13,6 +13,14 @@
       <itunes:email>vinayverma6230@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:category text="Kids &amp; Family" />
+    <item>
+      <title>चालाक रास्ता: तीन मित्रों की बुद्धिमत्ता</title>
+      <description>देखिए अप्पू, चिक्की और शरू की इस मजेदार कहानी को, जहाँ वे अपनी सूझबूझ से चालाक अजगर को हराते हैं। बच्चों के लिए एक बेहतरीन नैतिक कहानी!</description>
+      <guid isPermaLink="false">hi-2026-12-06-panchatantra</guid>
+      <pubDate>Sun, 06 Dec 2026 16:27:43 +0000</pubDate>
+      <enclosure url="https://Py-Vinay.github.io/moonbeam-podcast/hi/episodes/2026-12-06-panchatantra.mp3" length="3513202" type="audio/mpeg" />
+      <itunes:duration>219</itunes:duration>
+    </item>
     <item>
       <title>पिहू और सोए हुए बादल</title>
       <description>आम के शांत बाग में प्यारे मोर के बच्चे पिहू के साथ इस कोमल और सुखदायक सोने की कहानी में शामिल हों, जहाँ वह देखती है कि मुलायम सफेद बादल सोने कहाँ जाते हैं। बच्चों की शांत नींद के लिए एकदम सही।</description>

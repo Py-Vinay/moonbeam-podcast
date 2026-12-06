@@ -14,10 +14,18 @@
     </itunes:owner>
     <itunes:category text="Kids &amp; Family" />
     <item>
+      <title>Foxy and the Whispering Bridge</title>
+      <description>Join Foxy the little orange fox on an exciting adventure across the great canyon bridge to discover who is singing the forest to sleep! A cozy bedtime story for kids.</description>
+      <guid isPermaLink="false">en-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://Py-Vinay.github.io/moonbeam-podcast/en/episodes/2026-12-06.mp3" length="2588167" type="audio/mpeg" />
+      <itunes:duration>162</itunes:duration>
+    </item>
+    <item>
       <title>Golu and the Magical Golden Footprints</title>
       <description>Join Golu the baby elephant in an exciting jungle adventure as he follows a trail of magical glowing golden footprints! Perfect bedtime story for kids aged 3-6.</description>
       <guid isPermaLink="false">en-2026-12-05-adventure</guid>
-      <pubDate>Sat, 05 Dec 2026 05:00:37 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 08:14:57 +0000</pubDate>
       <enclosure url="https://Py-Vinay.github.io/moonbeam-podcast/en/episodes/2026-12-05-adventure.mp3" length="2512534" type="audio/mpeg" />
       <itunes:duration>157</itunes:duration>
     </item>

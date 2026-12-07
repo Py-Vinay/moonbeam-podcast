@@ -14,10 +14,18 @@
     </itunes:owner>
     <itunes:category text="Kids &amp; Family" />
     <item>
+      <title>आमों का गुप्त खजाना: एक पंचतंत्र की कहानी</title>
+      <description>देखिये मिट्ठू तोते, भीमा बंदर, कालु सुअर और मधु मक्खी की यह मज़ेदार पंचतंत्र कहानी। जब डींगें हांकने से भूखे सियारों को गुप्त आमों के बारे में पता चलता है, तो वे कैसे अपनी बुद्धि से बचते हैं? बच्चों के लिए बेहतरीन नैतिक कहानी।</description>
+      <guid isPermaLink="false">hi-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://Py-Vinay.github.io/moonbeam-podcast/hi/episodes/2026-12-07.mp3" length="4121737" type="audio/mpeg" />
+      <itunes:duration>258</itunes:duration>
+    </item>
+    <item>
       <title>चालाक रास्ता: तीन मित्रों की बुद्धिमत्ता</title>
       <description>देखिए अप्पू, चिक्की और शरू की इस मजेदार कहानी को, जहाँ वे अपनी सूझबूझ से चालाक अजगर को हराते हैं। बच्चों के लिए एक बेहतरीन नैतिक कहानी!</description>
       <guid isPermaLink="false">hi-2026-12-06-panchatantra</guid>
-      <pubDate>Sun, 06 Dec 2026 16:27:43 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 03:56:08 +0000</pubDate>
       <enclosure url="https://Py-Vinay.github.io/moonbeam-podcast/hi/episodes/2026-12-06-panchatantra.mp3" length="3513202" type="audio/mpeg" />
       <itunes:duration>219</itunes:duration>
     </item>

@@ -14,6 +14,14 @@
     </itunes:owner>
     <itunes:category text="Kids &amp; Family" />
     <item>
+      <title>The Great Mangrove Monster Panic</title>
+      <description>Join Neela the kingfisher and Bhola the monitor lizard in this classic Panchatantra-style fable about rumors and panic in the Sundarbans mangrove creek. Discover how they find the truth before chaos takes over!</description>
+      <guid isPermaLink="false">en-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://Py-Vinay.github.io/moonbeam-podcast/en/episodes/2026-12-08.mp3" length="5371778" type="audio/mpeg" />
+      <itunes:duration>336</itunes:duration>
+    </item>
+    <item>
       <title>Foxy and the Whispering Bridge</title>
       <description>Join Foxy the little orange fox on an exciting adventure across the great canyon bridge to discover who is singing the forest to sleep! A cozy bedtime story for kids.</description>
       <guid isPermaLink="false">en-2026-12-06</guid>
@@ -25,7 +33,7 @@
       <title>Golu and the Magical Golden Footprints</title>
       <description>Join Golu the baby elephant in an exciting jungle adventure as he follows a trail of magical glowing golden footprints! Perfect bedtime story for kids aged 3-6.</description>
       <guid isPermaLink="false">en-2026-12-05-adventure</guid>
-      <pubDate>Sun, 06 Dec 2026 08:23:27 +0000</pubDate>
+      <pubDate>Tue, 08 Dec 2026 05:38:56 +0000</pubDate>
       <enclosure url="https://Py-Vinay.github.io/moonbeam-podcast/en/episodes/2026-12-05-adventure.mp3" length="2512534" type="audio/mpeg" />
       <itunes:duration>157</itunes:duration>
     </item>

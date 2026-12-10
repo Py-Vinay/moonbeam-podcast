@@ -14,6 +14,14 @@
     </itunes:owner>
     <itunes:category text="Kids &amp; Family" />
     <item>
+      <title>The Echo at the Village Well</title>
+      <description>Join Koka, Phani, Hira, and Banti in this classic Panchatantra fable about a sudden loud crash at the village well. Will quick tempers ruin the day, or will Banti help them discover the truth? Perfect bedtime storytelling for kids.</description>
+      <guid isPermaLink="false">en-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://Py-Vinay.github.io/moonbeam-podcast/en/episodes/2026-12-10.mp3" length="3105181" type="audio/mpeg" />
+      <itunes:duration>194</itunes:duration>
+    </item>
+    <item>
       <title>The Great Mangrove Monster Panic</title>
       <description>Join Neela the kingfisher and Bhola the monitor lizard in this classic Panchatantra-style fable about rumors and panic in the Sundarbans mangrove creek. Discover how they find the truth before chaos takes over!</description>
       <guid isPermaLink="false">en-2026-12-08</guid>
@@ -25,7 +33,7 @@
       <title>The Net of True Friendship</title>
       <description>Join Chiku the crow, Chini the mouse, and Kacchu the tortoise as they team up to rescue Dheera the deer from a hunter's trap in this classic Panchatantra fable.</description>
       <guid isPermaLink="false">en-2026-12-08-3d</guid>
-      <pubDate>Tue, 08 Dec 2026 07:36:59 +0000</pubDate>
+      <pubDate>Thu, 10 Dec 2026 05:43:01 +0000</pubDate>
       <enclosure url="https://Py-Vinay.github.io/moonbeam-podcast/en/episodes/2026-12-08-3d.mp3" length="4882345" type="audio/mpeg" />
       <itunes:duration>305</itunes:duration>
     </item>
@@ -41,7 +49,7 @@
       <title>Golu and the Magical Golden Footprints</title>
       <description>Join Golu the baby elephant in an exciting jungle adventure as he follows a trail of magical glowing golden footprints! Perfect bedtime story for kids aged 3-6.</description>
       <guid isPermaLink="false">en-2026-12-05-adventure</guid>
-      <pubDate>Tue, 08 Dec 2026 07:36:59 +0000</pubDate>
+      <pubDate>Thu, 10 Dec 2026 05:43:01 +0000</pubDate>
       <enclosure url="https://Py-Vinay.github.io/moonbeam-podcast/en/episodes/2026-12-05-adventure.mp3" length="2512534" type="audio/mpeg" />
       <itunes:duration>157</itunes:duration>
     </item>

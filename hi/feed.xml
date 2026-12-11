@@ -1,18 +1,26 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
-    <title>Moonbeam Tales - Kids Adventure Stories (Hindi)</title>
+    <title>Magic Potli Tales - Kids Adventure Stories (Hindi)</title>
     <link>https://Py-Vinay.github.io/moonbeam-podcast/hi/feed.xml</link>
     <language>hi-IN</language>
     <description>Fun daily Hindi adventure, mystery, and curiosity stories for ages 5-10.</description>
-    <itunes:author>Moonbeam Tales</itunes:author>
+    <itunes:author>Magic Potli Tales</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://Py-Vinay.github.io/moonbeam-podcast/hi/cover.jpg" />
     <itunes:owner>
-      <itunes:name>Moonbeam Tales</itunes:name>
+      <itunes:name>Magic Potli Tales</itunes:name>
       <itunes:email>vinayverma6230@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:category text="Kids &amp; Family" />
+    <item>
+      <title>जंगल का नीला राजा</title>
+      <description>पंचतंत्र की इस मजेदार कहानी में देखिए कैसे नीले रंग में रंगी लोमड़ी जंगल की राजा बन बैठती है। बच्चों के लिए एक सुंदर और सीख देने वाली कहानी।</description>
+      <guid isPermaLink="false">hi-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://Py-Vinay.github.io/moonbeam-podcast/hi/episodes/2026-12-11.mp3" length="3574573" type="audio/mpeg" />
+      <itunes:duration>223</itunes:duration>
+    </item>
     <item>
       <title>चालाक बगुला और समझदार केकड़ा</title>
       <description>पढ़िए और सुनिए काकू केकड़े और चालाक बगुले की यह प्रसिद्ध पंचतंत्र की कहानी, जो बच्चों को सिखाती है सूझबूझ का पाठ।</description>
@@ -33,7 +41,7 @@
       <title>चालाक रास्ता: तीन मित्रों की बुद्धिमत्ता</title>
       <description>देखिए अप्पू, चिक्की और शरू की इस मजेदार कहानी को, जहाँ वे अपनी सूझबूझ से चालाक अजगर को हराते हैं। बच्चों के लिए एक बेहतरीन नैतिक कहानी!</description>
       <guid isPermaLink="false">hi-2026-12-06-panchatantra</guid>
-      <pubDate>Wed, 09 Dec 2026 04:58:49 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 17:17:24 +0000</pubDate>
       <enclosure url="https://Py-Vinay.github.io/moonbeam-podcast/hi/episodes/2026-12-06-panchatantra.mp3" length="3513202" type="audio/mpeg" />
       <itunes:duration>219</itunes:duration>
     </item>

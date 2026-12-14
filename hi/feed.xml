@@ -14,6 +14,14 @@
     </itunes:owner>
     <itunes:category text="Kids &amp; Family" />
     <item>
+      <title>कछुए की उड़ान और चुप रहने का इम्तिहान!</title>
+      <description>देखिए टिंकू कछुए और उसके हंस दोस्तों की मजेदार कहानी। क्या टिंकू आसमान में उड़ते समय अपनी लंबी जुबान पर लगाम रख पाएगा? बच्चों के लिए एक बेहद दिलचस्प और शिक्षाप्रद कहानी।</description>
+      <guid isPermaLink="false">hi-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://Py-Vinay.github.io/moonbeam-podcast/hi/episodes/2026-12-15.mp3" length="3265754" type="audio/mpeg" />
+      <itunes:duration>204</itunes:duration>
+    </item>
+    <item>
       <title>ऊँट की जादुई पोटली: कच्छ के रेगिस्तान की चालाकी!</title>
       <description>कच्छ के धूल भरे रास्ते पर जब तीन चालाक साथी एक सीधे-साधे ऊँट को ठगने की कोशिश करते हैं, तो कैसे अपनी बुद्धि से ऊँट उन सबको सबक सिखाता है। देखिए यह मजेदार और सीख से भरी कहानी!</description>
       <guid isPermaLink="false">hi-2026-12-13</guid>
@@ -49,7 +57,7 @@
       <title>चालाक रास्ता: तीन मित्रों की बुद्धिमत्ता</title>
       <description>देखिए अप्पू, चिक्की और शरू की इस मजेदार कहानी को, जहाँ वे अपनी सूझबूझ से चालाक अजगर को हराते हैं। बच्चों के लिए एक बेहतरीन नैतिक कहानी!</description>
       <guid isPermaLink="false">hi-2026-12-06-panchatantra</guid>
-      <pubDate>Sun, 13 Dec 2026 10:39:34 +0000</pubDate>
+      <pubDate>Mon, 14 Dec 2026 19:30:20 +0000</pubDate>
       <enclosure url="https://Py-Vinay.github.io/moonbeam-podcast/hi/episodes/2026-12-06-panchatantra.mp3" length="3513202" type="audio/mpeg" />
       <itunes:duration>219</itunes:duration>
     </item>
